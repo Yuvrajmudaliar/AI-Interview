@@ -30,6 +30,15 @@ app.use('/api/v1/interview',interviewRouter)
 app.use('/api/v1/payment',paymentRouter)
 
 const PORT=process.env.PORT||6000;
+
+app.get("/health", (req, res) => {
+  res.status(200).json({
+    status: "healthy",
+    message: "Server is running"
+  });
+});
+
+
 app.listen(PORT,()=>{
     console.log(`Server is running on Port ${PORT}`);
     connectDb();
