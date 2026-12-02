@@ -1,4 +1,4 @@
-import express from "express";
+yimport express from "express";
 import authMiddleware from "../middlewares/auth.middleware.js"
 import { upload } from "../middlewares/multer.middleware.js";
 import { analyzeResume, finishInterview, generateQuestion, getInterviewReport, getMyInterviews, submitAnswer } from "../controllers/interview.controller.js";
