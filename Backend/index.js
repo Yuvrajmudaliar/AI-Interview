@@ -1,4 +1,4 @@
-import express from 'express';
+2import express from 'express';
 import dotenv from 'dotenv';
 import connectDb from './config/connectDb.js';
 import authRouter from './routes/auth.route.js';
@@ -10,7 +10,7 @@ import paymentRouter from './routes/payment.route.js';
 dotenv.config();
 
 const app= express();
-app.set("trust proxy", 1); 
+app.set("trust proxy", 1);
 app.use(cookieParser());
 app.use(cors({
   origin: "https://yuvixa-ai.onrender.com",
