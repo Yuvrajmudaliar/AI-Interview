@@ -21,7 +21,7 @@ useEffect(() => {
   const getUser = async () => {
     try {
       const result = await axios.get(
-        serverUrl + "/api/v1/user/currentUser",
+        serverUrl + "/api/v1/user/currentUser" ,
         {
           withCredentials: true,
         }
