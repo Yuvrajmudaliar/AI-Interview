@@ -1,4 +1,4 @@
-import React from "react";
+4import React from "react";
 import { FaRobot } from "react-icons/fa";
 import { IoSparkles } from "react-icons/io5";
 import { FcGoogle } from "react-icons/fc";
@@ -21,7 +21,7 @@ function Auth({ isModel = false, onClose }) {
 //       let name = User.displayName;
 //       let email = User.email;
 //       const result = await axios.post(
-//         serverUrl + "/api/v1/auth/google",
+//         serverUrl + "/api/v1/auth/google" ,
 //         {
 //           name,
 //           email,
