@@ -1,4 +1,4 @@
-2import express from 'express';
+import express from 'express';
 import dotenv from 'dotenv';
 import connectDb from './config/connectDb.js';
 import authRouter from './routes/auth.route.js';
