@@ -12,7 +12,7 @@ function Timer({ timeLeft, totalTime }) {
            textSize: "28px",
            pathColor: "#7a2f43",
            textColor: "#9b3d55",
-           trailColor: "#eaded1",
+           trailColor: "#eaded1" ,
         })}
         />
 
