@@ -1,4 +1,4 @@
-4import React from "react";
+import React from "react";
 import { FaRobot } from "react-icons/fa";
 import { IoSparkles } from "react-icons/io5";
 import { FcGoogle } from "react-icons/fc";
