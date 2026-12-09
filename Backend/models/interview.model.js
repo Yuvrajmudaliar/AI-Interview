@@ -5,7 +5,7 @@ const questionsSchema = new mongoose.Schema({
 
   difficulty: String,
 
-  timeLimit: Number,
+  timeLimit: Number ,
 
   answer: String,
 
