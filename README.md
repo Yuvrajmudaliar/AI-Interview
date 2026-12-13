@@ -2,9 +2,7 @@
 
 Yuvixa AI is an AI-powered mock interview platform designed to help users practice interviews and improve their interview preparation through AI integration.
 
-## 🚀 Live Demo
-
-[Try Yuvixa AI](https://yuvixa-ai.onrender.com/)
+## 🚀 Live Demo : (https://yuvixa-ai.onrender.com/)
 
 ## 🛠️ Tech Stack
 
@@ -25,6 +23,13 @@ The application uses a React frontend connected to a Node.js and Express backend
 - Express and Node.js handle backend operations and API requests.
 - MongoDB manages application data.
 - OpenRouter connects the application to AI models.
+
+flowchart TD
+    A["User"] --> B["React.js Frontend"]
+    B <-->|"API Requests / Responses"| C["Node.js + Express Backend"]
+    C <--> D[("MongoDB Database")]
+    C <-->|"AI API Requests / Responses"| E["OpenRouter API"]
+    E <--> F["AI Model"]
 
 ## 💻 Installation and Setup
 
