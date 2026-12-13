@@ -24,12 +24,16 @@ The application uses a React frontend connected to a Node.js and Express backend
 - MongoDB manages application data.
 - OpenRouter connects the application to AI models.
 
+## System Architecture
+
+```mermaid
 flowchart TD
-    A["User"] --> B["React.js Frontend"]
-    B <-->|"API Requests / Responses"| C["Node.js + Express Backend"]
-    C <--> D[("MongoDB Database")]
-    C <-->|"AI API Requests / Responses"| E["OpenRouter API"]
-    E <--> F["AI Model"]
+    A([User]) --> B[React.js Frontend]
+    B <-->|API Request / Response| C[Node.js + Express Backend]
+    C <--> D[(MongoDB Database)]
+    C <-->|AI Request / Response| E[OpenRouter API]
+    E <--> F[AI Model]
+```
 
 ## 💻 Installation and Setup
 
